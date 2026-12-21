@@ -94,3 +94,11 @@ number, so the CLI's safety comparison never matches. It is not related to the p
 
 With that shim, `zenith check --upload-size` reported "Project check passed. Local checks passed."
 `zenith up` has **not** been run; server-side validation and a live preview are still to do.
+
+## Weeny Cloud
+
+[Deploy 3DTool](https://weeny.cloud/deploy/3dtool) on a Weeny Cloud VM. The
+container runs the standalone Next.js app and exposes Shape Studio at `/studio`
+over private HTTPS. Visitors can enter their own Hugging Face token in the app
+if they want hosted generation. See the [Docker hosting guide](https://weeny.cloud/recipes/3dtool)
+for the setup and AR link considerations.
